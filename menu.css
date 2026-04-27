@@ -1,0 +1,385 @@
+*{
+margin: 0;
+padding: 0;
+list-style: none;
+text-decoration: none;
+box-sizing: border-box;
+font-family: 'Montserrat', sans-serif;
+}
+
+body{
+background:#8d6e63;
+}
+
+.wrapper .top_navbar{
+background-color: #5d4a37;
+width: 70px;
+height: 50px;
+display: flex;
+position: fixed;
+top: 70px;
+}
+
+.wrapper .top_navbar .hamburger{
+width: 70px;
+height: 100%;
+background:#5d4a37;
+padding: 15px 17px;
+cursor: pointer;
+}
+
+.wrapper .top_navbar .hamburger div{
+width: 35px;
+height: 4px;
+background:rgb(226, 191, 146);
+margin: 5px 0;
+}
+
+.wrapper .top_navbar .top_menu{
+width: 100%;
+height: 100%;
+background:#5d4a37;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0 20px;
+box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+.wrapper .top_navbar .top_menu .logo{
+color:rgb(226, 191, 146);
+font-size: 15px;
+font-weight: 700;
+letter-spacing: 3px;
+}
+
+.wrapper .top_navbar .top_menu ul{
+display: flex;
+}
+
+.wrapper .top_navbar .top_menu ul li a{
+display: block;
+margin: 0 10px;
+width: 35px;
+height: 35px;
+line-height: 35px;
+text-align: center;
+border: 1px solidrgb(173, 122, 46);
+border-radius: 50%;
+color:rgb(226, 191, 146);
+}
+
+.wrapper .top_navbar .top_menu ul li a:hover{
+background:rgb(255, 255, 255);
+color: #533910;
+}
+
+.wrapper .top_navbar .top_menu ul li a:hover i{
+color: #633f13;
+}
+
+.wrapper .sidebar {
+  position: sticky;
+  top: 0;
+  background: #5d4a37;
+  width: 100%;
+  height: auto;
+  transition: all 0.3s ease;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  overflow: visible;
+}
+
+.wrapper .sidebar ul {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wrapper .sidebar ul li {
+  flex: 0 1 auto;
+}
+
+.wrapper .sidebar ul li a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 20px;
+  color: rgb(226, 183, 146);
+  position: relative;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background 0.3s, color 0.3s;
+}
+
+.wrapper .sidebar ul li a:before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: rgb(226, 191, 146);
+  display: none;
+}
+
+.wrapper .sidebar ul li a span.icon {
+  margin-bottom: 5px;
+}
+
+.wrapper .sidebar ul li a span.title {
+  font-size: 12px;
+}
+
+.wrapper .sidebar ul li a:hover,
+.wrapper .sidebar ul li a.active {
+  background: #b57643;
+  color: #fff;
+}
+
+.wrapper .sidebar ul li a:hover:before,
+.wrapper .sidebar ul li a.active:before {
+  display: block;
+}
+
+
+.wrapper .main_container{
+width: (100% - 200px);
+margin-top: 70px;
+padding: 15px;
+transition: all 0.3s ease;
+}
+
+.wrapper .main_container .item{
+background: #8d6e63;
+margin-bottom: 10px;
+padding: 15px;
+font-size: 14px;
+line-height: 22px;
+}
+
+
+
+.menu-section h2{
+font-size: 40px;
+text-align: center;
+color: white;
+}
+.menu-main-content {
+flex: 1;
+margin: 3rem 0;
+transform: translateY(20px);
+transition: all 0.5s ease;
+}
+
+
+.profile-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  min-width: 150px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  z-index: 999;
+  flex-direction: column;
+  padding: 0.5rem;
+}
+
+.dropdown-menu button {
+  background: none;
+  border: none;
+  padding: 0.6rem 1rem;
+  width: 100%;
+  text-align: left;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #333;
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-menu button:hover {
+  background-color: #f2f2f2;
+}
+
+.profile-dropdown.show .dropdown-menu {
+  display: flex;
+}
+
+
+@media (max-width: 768px) {
+  .wrapper .sidebar ul li a {
+    display: flex;
+    align-items: center;
+    padding: 10px 10px;
+    
+  }
+
+  .wrapper .sidebar ul li a span.icon {
+    margin-bottom: 5px;
+  }
+
+  .wrapper .sidebar ul li a span.title {
+    display: none;
+  }
+
+  .wrapper .sidebar ul li a:hover,
+  .wrapper .sidebar ul li a.active {
+    background: #b57643;
+    color: #fff;
+  }
+
+  .menu-section h2{
+  font-size: 25px;
+  }
+
+}
+
+/* Make it compact on tablets and phones */
+@media (max-width: 768px) {
+  h2{
+    font-size: 25px;
+  }
+  button {
+    font-size: 0.85rem;
+    padding: 0.25rem 0.5rem;
+    margin-left: 0.3rem;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  button {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.4rem;
+    margin-left: 0.2rem;
+  }
+  .wrapper .top_navbar .top_menu .logo{
+    font-size: 10px;
+    font-weight: 400;
+    }
+}
+
+/* --- Modal and Form Responsiveness for Small Screens --- */
+@media (max-width: 375px) {
+    .modal-content {
+        width: 95%;
+        padding: 1rem;
+        font-size: 0.9rem;
+    }
+
+    .form-group label {
+        font-size: 0.9rem;
+    }
+
+    .form-group input {
+        font-size: 0.9rem;
+        padding: 0.6rem;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .form-buttons button {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .feature-cards {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .feature-card {
+        width: 100%;
+    }
+    .wrapper .top_navbar .top_menu .logo{
+    font-size: 10px;
+    font-weight: 400;
+    }
+    button {
+    font-size: 0.8rem;
+  }
+}
+@media (max-width: 900px) {
+  .coffee-item {
+    width: 45%; /* 2 items per row */
+    height: auto; /* allow height to adjust */
+  }
+   .coffee-item h3 {
+    font-size: 1.3rem;
+  }
+  
+  .coffee-item p {
+    font-size: 0.95rem;
+  }
+  
+  .coffee-item .price {
+    font-size: 1.1rem;
+  }
+  
+  .order-btn {
+    font-size: 0.95rem;
+  }
+  button {
+    font-size: 0.95rem;
+  }
+
+}
+
+/* Small screens (mobile phones) */
+@media (max-width: 600px) {
+  .coffee-items {
+    gap: 1rem;
+  }
+  
+  .coffee-item {
+    width: 100%; /* single column */
+    height: auto;
+    padding: 1rem;
+  }
+
+  .coffee-item h3 {
+    font-size: 1rem;
+  }
+  
+  .coffee-item p {
+    font-size: 0.9rem;
+  }
+  
+  .coffee-item .price {
+    font-size: 1rem;
+  }
+  
+  .order-btn {
+    font-size: 0.9rem;
+  }
+  button {
+    font-size: 0.9rem;
+  }
+
+}
+
+  
+
+
+
